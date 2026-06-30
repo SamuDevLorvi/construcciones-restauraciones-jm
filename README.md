@@ -39,9 +39,9 @@ Página web corporativa desarrollada para una empresa de reformas y construcció
 ## 🛠️ Instalación
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/SamuDevLorvi/construcciones-restauraciones-jm.git
 
-cd <NOMBRE_DEL_PROYECTO>
+cd construcciones-restauraciones-jm
 
 npm install
 
