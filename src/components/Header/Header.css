@@ -1,0 +1,143 @@
+.header {
+     width: 100%;
+     height: 100vh;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     position: relative;
+     display: flex;
+}
+
+/* Oscurecer ligeramente (como en diseño) */
+.header__overlay {
+     width: 100%;
+     height: 100%;
+     background: rgba(0, 0, 0, 0.3);
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     padding: 2rem;
+}
+
+/* Top (logo + menú) */
+.header__top {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.header__logo {
+     width: 110px;
+     /* height: auto; */
+}
+
+.header__menu {
+     display: flex;
+     flex-direction: column;
+     gap: 5px;
+     cursor: pointer;
+}
+
+.header__menu span {
+     width: 30px;
+     height: 3px;
+     background: white;
+}
+
+/* Texto principal */
+.header__content {
+     display: flex;
+     justify-content: flex-end;
+     align-items: center;
+     height: 100%;
+}
+
+.header__content h1 {
+     color: #e3cfa3; /* tono beige del diseño */
+     font-size: 3rem;
+     max-width: 500px;
+     text-align: right;
+     line-height: 1.2;
+}
+/*MENU*/
+.header__top {
+     position: relative;
+}
+
+.header__menu {
+     background: none;
+     border: none;
+     display: flex;
+     flex-direction: column;
+     gap: 6px;
+     cursor: pointer;
+     z-index: 20;
+}
+
+.header__menu span {
+     width: 38px;
+     height: 4px;
+     background: white;
+     border-radius: 999px;
+}
+.header__nav {
+     position: absolute;
+     top: 75px;
+     right: 0;
+     display: none;
+     flex-direction: column;
+     align-items: flex-end;
+     gap: 18px;
+}
+
+.header__nav.active {
+     display: flex;
+}
+.header__nav button {
+     background: transparent;
+     border: none;
+     color: var(--color-white);
+     font-family: "Radley", serif;
+     font-size: 1.2rem;
+     font-weight: 700;
+     cursor: pointer;
+     padding: 0;
+     text-align: right;
+     transition:
+          color 0.25s ease,
+          opacity 0.25s ease;
+}
+
+.header__nav button:hover {
+     color: var(--color-beige);
+     opacity: 0.9;
+}
+
+.header__nav.active {
+     display: flex;
+}
+
+/*RESPONSIVE*/
+@media (max-width: 768px) {
+     .header__content {
+          justify-content: center;
+          text-align: center;
+     }
+
+     .header__content h1 {
+          font-size: 2rem;
+     }
+     .header__nav {
+          top: 75px;
+          right: 0;
+          align-items: flex-end;
+          gap: 16px;
+     }
+
+     .header__nav button {
+          width: auto;
+          font-size: 1.1rem;
+          text-align: right;
+          padding: 0;
+     }
+}

@@ -1,0 +1,89 @@
+/*TESTIMONIALS*/
+.testimonials {
+     background-color: var(--color-dark);
+     padding: 70px 30px 90px;
+     text-align: center;
+}
+
+.testimonials-title {
+     font-family: "Radley", serif;
+     font-size: clamp(2.2rem, 8vw, 3rem);
+     font-weight: 400;
+     color: var(--color-beige);
+     margin-bottom: 55px;
+}
+
+.testimonials-grid {
+     max-width: 1200px;
+     margin: 0 auto;
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+     flex-wrap: wrap;
+}
+
+.testimonial-card {
+     width: 295px;
+     min-height: 315px;
+     border: 1px solid var(--color-beige);
+     padding: 28px 24px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+}
+
+.testimonial-card:hover {
+     transform: translateY(-4px);
+     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.quote {
+     font-family: "Radley", serif;
+     font-size: 2.8rem;
+     color: var(--color-beige);
+}
+
+.quote-top {
+     margin-bottom: 12px;
+}
+
+.quote-bottom {
+     margin-top: 18px;
+}
+
+.testimonial-text {
+     font-family: "Radley", serif;
+     font-size: 0.95rem;
+     line-height: 1.7;
+     color: var(--color-beige);
+     max-width: 210px;
+     margin: 0 auto 22px;
+}
+
+.testimonial-client {
+     font-family: "Radley", serif;
+     font-size: 0.95rem;
+     font-weight: 700;
+     color: var(--color-white);
+     margin: 0;
+}
+/*TESTIMONIALS RESPONSIVE*/
+@media (max-width: 768px) {
+     .testimonials {
+          padding: 60px 20px;
+     }
+
+     .testimonials-title {
+          font-size: 1.8rem;
+     }
+
+     .testimonial-card {
+          width: 100%;
+          max-width: 320px;
+          min-height: auto;
+     }
+}
